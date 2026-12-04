@@ -41,7 +41,7 @@ Verified on an LG OLED G4 (webOS 24, firmware 43.21.73) in Developer Mode, witho
 
 | TV | Firmware | Result | Reported in |
 |---|---|---|---|
-| OLED83G45LW (G4, 2024) | 43.21.96 | MJPEG and WebRTC (UniFi doorbell); a PIP over YouTube keeps it playing | maintainer |
+| OLED83G45LW (G4, 2024) | 43.21.96 | MJPEG and WebRTC (UniFi doorbell); YouTube, Netflix and Oneplay keep playing under a PIP | maintainer |
 | OLED65G4 (G4, 2024) | 23.23.30 | Works with MJPEG | #7 |
 | 32LR60006LA | 13.50.35 | Works | #8 |
 | webOS 22 TV | | Works after the PIP sizing fix | #6 |

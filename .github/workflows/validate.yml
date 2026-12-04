@@ -46,4 +46,7 @@ jobs:
       - run: npm ci
       - run: npm install -g @webos-tools/cli
       - run: for f in app/js/*.js scripts/*.mjs; do node --check "$f"; done
+      # webOS 6 (2021) runs Chromium 79: no `inset`, flex `gap`, `aspect-ratio` or `:is()`/`:where()`.
+      - name: CSS works on older webOS
+        run: "! grep -nE '(^|[;{[:space:]])(inset|gap|row-gap|column-gap|aspect-ratio)[[:space:]]*:|:(is|where|has)\\(' app/css/*.css"
       - run: npm run package
